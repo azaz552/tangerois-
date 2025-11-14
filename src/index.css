@@ -1,13 +1,90 @@
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f5dc; /* beige clair */
+  font-family: "Poppins", sans-serif;
+  color: #333;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.navbar {
+  background-color: #b30000; /* rouge Tangerois */
 }
+
+.navbar-brand {
+  color: #f5f5dc !important;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.navbar img {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.nav-link {
+  color: #f5f5dc !important;
+}
+
+.nav-link:hover {
+  color: #fff !important;
+  text-decoration: underline;
+}
+
+.card {
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px rgba(179, 0, 0, 0.3);
+}
+
+.filter-box {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+}
+
+.btn-primary {
+  background-color: #b30000;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #800000;
+}
+
+.footer {
+  background-color: #333;
+  color: #f5f5dc;
+  text-align: center;
+  padding: 10px;
+  margin-top: 40px;
+}
+
+
+
+
+.hero {
+  background: linear-gradient(to right, #d6cecec5, #a39696);
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+  margin-top: -20px; /* Pour compenser le padding-top du container */
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+.hero .btn {
+  background-color: #800000;
+    border: none;
+
+}
+
+
